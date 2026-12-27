@@ -1,0 +1,260 @@
+{
+  "offer_id": "1056347734918",
+  "product": "超细纤维吸水洗碗抹布",
+  "price_cny": "0.17",
+  "patterns": {
+    "FRESH": "小清新-奶油波点(源SKU图顶部主图案)",
+    "SAKURA": "粉樱花",
+    "LILAC": "紫丁香",
+    "AVOCADO": "牛油果",
+    "ROSE": "绿玫瑰",
+    "VINTAGE": "复古碎花-青绿小碎花(源SKU图顶部主图案)"
+  },
+  "sizes_cm": [
+    "20x20",
+    "25x25",
+    "30x30"
+  ],
+  "cards_planned": 18,
+  "images_per_card": 12,
+  "method": "每张 media.image_gen 源图参考逐张AI重新设计,非套框/非源图直传;逐张read审计",
+  "source_counts": {
+    "main": 5,
+    "sku": 6,
+    "detail": 7,
+    "src_dir": "batch_1056347734918/src/"
+  },
+  "images": [
+    {
+      "file": "main_FRESH.jpg",
+      "text_ru": "САЛФЕТКА В ГОРОШЕК / Впитывающая микрофибра",
+      "size": "900x1200",
+      "format": "JPG",
+      "audit": "pass",
+      "checks": "图案颜色对应/产品约55-75%/俄文正确/无中文/无品牌/文案不重复"
+    },
+    {
+      "file": "main_SAKURA.jpg",
+      "text_ru": "РОЗОВАЯ САКУРА / Мягкая салфетка для посуды",
+      "size": "900x1200",
+      "format": "JPG",
+      "audit": "pass",
+      "checks": "图案颜色对应/产品约55-75%/俄文正确/无中文/无品牌/文案不重复"
+    },
+    {
+      "file": "main_LILAC.jpg",
+      "text_ru": "СИРЕНЬ / Для кухни и посуды",
+      "size": "900x1200",
+      "format": "JPG",
+      "audit": "pass",
+      "checks": "图案颜色对应/产品约55-75%/俄文正确/无中文/无品牌/文案不重复"
+    },
+    {
+      "file": "main_AVOCADO.jpg",
+      "text_ru": "АВОКАДО / Яркий принт для кухни",
+      "size": "900x1200",
+      "format": "JPG",
+      "audit": "pass",
+      "checks": "图案颜色对应/产品约55-75%/俄文正确/无中文/无品牌/文案不重复"
+    },
+    {
+      "file": "main_ROSE.jpg",
+      "text_ru": "ЗЕЛЁНАЯ РОЗА / Нежный принт, мягкий ворс",
+      "size": "900x1200",
+      "format": "JPG",
+      "audit": "pass",
+      "checks": "图案颜色对应/产品约55-75%/俄文正确/无中文/无品牌/文案不重复"
+    },
+    {
+      "file": "main_VINTAGE.jpg",
+      "text_ru": "ВИНТАЖНЫЕ ЦВЕТЫ / Салфетка из микрофибры",
+      "size": "900x1200",
+      "format": "JPG",
+      "audit": "pass",
+      "checks": "图案颜色对应/产品约55-75%/俄文正确/无中文/无品牌/文案不重复"
+    },
+    {
+      "file": "set01.jpg",
+      "text_ru": "ВПИТЫВАЕТ ВОДУ / Быстро и без луж",
+      "size": "900x1200",
+      "format": "JPG",
+      "audit": "pass",
+      "checks": "图案颜色对应/产品约55-75%/俄文正确/无中文/无品牌/文案不重复"
+    },
+    {
+      "file": "set02.jpg",
+      "text_ru": "УБИРАЕТ ЖИР / Чистая посуда без разводов",
+      "size": "900x1200",
+      "format": "JPG",
+      "audit": "pass",
+      "checks": "图案颜色对应/产品约55-75%/俄文正确/无中文/无品牌/文案不重复"
+    },
+    {
+      "file": "set03.jpg",
+      "text_ru": "СУХАЯ СТОЛЕШНИЦА / Одним движением руки",
+      "size": "900x1200",
+      "format": "JPG",
+      "audit": "pass",
+      "checks": "图案颜色对应/产品约55-75%/俄文正确/无中文/无品牌/文案不重复"
+    },
+    {
+      "file": "set04.jpg",
+      "text_ru": "МЯГКИЙ ВОРС / Нежный к посуде и рукам",
+      "size": "900x1200",
+      "format": "JPG",
+      "audit": "pass",
+      "checks": "图案颜色对应/产品约55-75%/俄文正确/无中文/无品牌/文案不重复"
+    },
+    {
+      "file": "set05.jpg",
+      "text_ru": "ТРИ РАЗМЕРА / 20×20, 25×25, 30×30 см",
+      "size": "900x1200",
+      "format": "JPG",
+      "audit": "pass",
+      "checks": "图案颜色对应/产品约55-75%/俄文正确/无中文/无品牌/文案不重复"
+    },
+    {
+      "file": "set06.jpg",
+      "text_ru": "6 РАСЦВЕТОК / Выберите свою",
+      "size": "900x1200",
+      "format": "JPG",
+      "audit": "pass",
+      "checks": "图案颜色对应/产品约55-75%/俄文正确/无中文/无品牌/文案不重复"
+    },
+    {
+      "file": "set07.jpg",
+      "text_ru": "УДОБНО СУШИТЬ / Всегда под рукой",
+      "size": "900x1200",
+      "format": "JPG",
+      "audit": "pass",
+      "checks": "图案颜色对应/产品约55-75%/俄文正确/无中文/无品牌/文案不重复"
+    },
+    {
+      "file": "set08.jpg",
+      "text_ru": "ДЛЯ ВСЕГО ДОМА / Кухня, ванная и стол",
+      "size": "900x1200",
+      "format": "JPG",
+      "audit": "pass",
+      "checks": "图案颜色对应/产品约55-75%/俄文正确/无中文/无品牌/文案不重复"
+    },
+    {
+      "file": "set09.jpg",
+      "text_ru": "ЛЕГКО ОТЖИМАЕТСЯ / Стирается и служит снова",
+      "size": "900x1200",
+      "format": "JPG",
+      "audit": "pass",
+      "checks": "图案颜色对应/产品约55-75%/俄文正确/无中文/无品牌/文案不重复"
+    },
+    {
+      "file": "set10.jpg",
+      "text_ru": "ПЛОТНАЯ ТКАНЬ / Держит форму после стирки",
+      "size": "900x1200",
+      "format": "JPG",
+      "audit": "pass",
+      "checks": "图案颜色对应/产品约55-75%/俄文正确/无中文/无品牌/文案不重复"
+    },
+    {
+      "file": "set11.jpg",
+      "text_ru": "ЧИСТОТА БЕЗ УСИЛИЙ / Красиво и практично каждый день",
+      "size": "900x1200",
+      "format": "JPG",
+      "audit": "pass",
+      "checks": "图案颜色对应/产品约55-75%/俄文正确/无中文/无品牌/文案不重复"
+    }
+  ],
+  "image_count": 17,
+  "main_count": 6,
+  "set_count": 11,
+  "regenerated": 0,
+  "videos": [
+    {
+      "file": "video_FRESH.mp4",
+      "frames": [
+        "main_FRESH.jpg",
+        "set01.jpg",
+        "set02.jpg",
+        "set03.jpg",
+        "set04.jpg",
+        "set05.jpg"
+      ],
+      "seconds_per_image": 2,
+      "duration_s": 12,
+      "size": "900x1200"
+    },
+    {
+      "file": "video_SAKURA.mp4",
+      "frames": [
+        "main_SAKURA.jpg",
+        "set01.jpg",
+        "set02.jpg",
+        "set03.jpg",
+        "set04.jpg",
+        "set05.jpg"
+      ],
+      "seconds_per_image": 2,
+      "duration_s": 12,
+      "size": "900x1200"
+    },
+    {
+      "file": "video_LILAC.mp4",
+      "frames": [
+        "main_LILAC.jpg",
+        "set01.jpg",
+        "set02.jpg",
+        "set03.jpg",
+        "set04.jpg",
+        "set05.jpg"
+      ],
+      "seconds_per_image": 2,
+      "duration_s": 12,
+      "size": "900x1200"
+    },
+    {
+      "file": "video_AVOCADO.mp4",
+      "frames": [
+        "main_AVOCADO.jpg",
+        "set01.jpg",
+        "set02.jpg",
+        "set03.jpg",
+        "set04.jpg",
+        "set05.jpg"
+      ],
+      "seconds_per_image": 2,
+      "duration_s": 12,
+      "size": "900x1200"
+    },
+    {
+      "file": "video_ROSE.mp4",
+      "frames": [
+        "main_ROSE.jpg",
+        "set01.jpg",
+        "set02.jpg",
+        "set03.jpg",
+        "set04.jpg",
+        "set05.jpg"
+      ],
+      "seconds_per_image": 2,
+      "duration_s": 12,
+      "size": "900x1200"
+    },
+    {
+      "file": "video_VINTAGE.mp4",
+      "frames": [
+        "main_VINTAGE.jpg",
+        "set01.jpg",
+        "set02.jpg",
+        "set03.jpg",
+        "set04.jpg",
+        "set05.jpg"
+      ],
+      "seconds_per_image": 2,
+      "duration_s": 12,
+      "size": "900x1200"
+    }
+  ],
+  "video_count": 6,
+  "notes": [
+    "FRESH与VINTAGE源SKU图为多图案叠放,主图取顶部主图案单品呈现,避免误导为混装",
+    "未建卡/未改ledger/未推GitHub"
+  ]
+}
